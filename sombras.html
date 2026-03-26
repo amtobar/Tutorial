@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/estilo1.css">
+    <title>Sombras</title>
+</head>
+<body>
+    <header>
+         <h1>Tutorial CSS Sombras</h1>
+    </header>
+
+    <nav>
+         <ul>
+            
+            <li> <a href="bordes.html">Bordes</a></li>
+            <li> <a href="sombras.html">Sombras</a></li>
+            <li> <a href="imagenes.html">Cajas</a></li>
+            <li> <a href="posicion.html">Posicion</a></li>
+            <li> <a href="transformacion.html">Transformacion</a></li>
+            <li> <a href="formularios.html">Formularios</a></li>
+            <li> <a href="iframe.html">iframe</a></li>
+            <li> <a href="Transiciones.html">Transiciones</a></li>
+            <li> <a href="columnas.html">Columnas</a></li>
+            <li> <a href="video.html">Video</a></li>
+            <li> <a href="audio.html">Audio</a></li>
+            <li> <a href="transparencia.html">Transparencia</a></li>
+            <li> <a href="animacion.html">Animacion</a></li>
+            <li> <a href="SGV.html">SGV</a></li>
+            <li> <a href="responsive.html">Responsive</a></li>
+            <li> <a href="contenidoeditable.html">Contenido Editable</a></li>
+            <li> <a href="storage.html">Storage</a></li>
+
+
+        </ul>
+    </nav>
+
+    <section>
+        <h2>Sombras de < div > (cajas)</h2>
+        <article>
+            <h3>Ejemplo</h3>
+            <div id="sombra">
+                Con HTML5 podemos crear de una manera sencilla tanto sombras para zonas del
+                 HTML (< div >, < article >, < footer >, < header >...), como para textos.
+                  Aunque cada uno de estos tipos de sombra tiene su propia etiqueta, la sintaxis sigue la misma lógica.
+
+            </div>
+            <br>
+            <h4>sombras internas</h4>
+            <p>
+                Para crear sombras internas únicamente tenemos que añadir el valor inset al final
+                 de 'box-shadow':
+            </p>
+            <h3>ejemplo</h3>
+            <div id="interna">
+                sombra interna
+            </div>
+            <ul>
+                <li>  (7px), es la separación horizontal de la sombra (hacia la derecha, ya que es positivo).</li>
+                <li>  (20px)  es la separación vertical de la sombra (hacia abajo, ya que es positivo).</li>
+                <li> (10px)   es la suavidad de la sombra.</li>
+                <li>  color, es el color de la sombra. </li>
+
+            </ul>
+        </article>
+        <h2>Creacion de halos o resplandores</h2>
+        <article>
+            <p>
+                Para crear un halo o resplandor que rodee una caja o el < div >
+                 que corresponda indicamos '0px' en los dos primeros valores y especificamos el color del resplandor.
+            </p>
+            <h3>Ejemplos</h3>
+            <div id="Halo">
+observar el Halo
+            </div>
+
+        </article>
+        <h2>sombras en texto</h2>
+        <article>
+            <p>
+                En el caso de las sombras en textos utilizamos la etiqueta 'text-shadow', 
+                que funciona exactamente igual que 'box-shadow':
+            </p>
+            <h3>ejemplo</h3>
+            <p id="sombra_texto"> Apropiacion de sombra en el texto</p>
+        </article>
+        <h2>multiples sombras</h2>
+        <article>
+            <p>
+                Para aplicar más de una sombra a un mismo elemento debemos añadir 
+                los diferentes parámetros de cada una de las sombras separadas por comas:
+            </p>
+            <h3>Ejemplo</h3>
+            <div id="multiples">
+                multiples sombras
+        </article>
+        
+    </section>
+         <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</body>
+</body>
+</html>

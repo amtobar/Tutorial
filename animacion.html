@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="CSS/estilo1.css">
+    <title> Animaciones</title>
+</head>
+<body>
+    <header>
+        <h1>Animaciones</h1>
+    </header>
+    <nav>
+        <ul>
+            
+            <li> <a href="bordes.html">Bordes</a></li>
+            <li> <a href="sombras.html">Sombras</a></li>
+            <li> <a href="imagenes.html">Cajas</a></li>
+            <li> <a href="posicion.html">Posicion</a></li>
+            <li> <a href="transformacion.html">Transformacion</a></li>
+            <li> <a href="formularios.html">Formularios</a></li>
+            <li> <a href="iframe.html">iframe</a></li>
+            <li> <a href="Transiciones.html">Transiciones</a></li>
+            <li> <a href="columnas.html">Columnas</a></li>
+            <li> <a href="video.html">Video</a></li>
+            <li> <a href="audio.html">Audio</a></li>
+            <li> <a href="transparencia.html">Transparencia</a></li>
+            <li> <a href="animacion.html">Animacion</a></li>
+            <li> <a href="SGV.html">SGV</a></li>
+            <li> <a href="responsive.html">Responsive</a></li>
+            <li> <a href="contenidoeditable.html">Contenido Editable</a></li>
+            <li> <a href="storage.html">Storage</a></li>
+
+        </ul>
+    </nav>
+    <div>
+<div>
+     <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="Imagenes/banner1.png" class="d-block w-100" alt="">
+    </div>
+    <div class="carousel-item">
+      <img src="Imagenes/banner2.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="Imagenes/banner3.png" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</div>
+
+<section>
+    <h2>Animation</h2>
+<article>
+    <p>De una manera parecida a las transiciones, pero con una mayor potencialidad, en HTML5 tenemos a nuestra disposición las animaciones (animation).</p><br>
+    <p>Para empezar con algo sencillo, primero vamos a hacer paso a paso que el martillo (creado en SVG) -y que ya hemos utilizado en otros temas- gire al colocar el cursor encima.</p><br>
+    <p><b>el cursor encima del martillo</b> para ver la animación.</p>
+
+</article>
+
+<h2>Paso a paso</h2>
+<article>
+<h1><b><span class="resaltado"> 1. Creamos el objeto a animar</span></b></h1>
+<br>
+<p>Primero, creamos dentro de un &lt;div&gt; el objeto, imagen o texto que realizará la animación (en este caso, el martillo).</p><br>
+<p>Así, dentro de la página html, creamos un &lt;div&gt; llamado martillo y dentro creamos un dibujo SVG del martillo que rotará.</p>
+<img src="../Tutorial/Imagenes/animacion.png">
+
+<div id="martilloAnimado">
+  <svg width="120" height="190" xmlns="http://www.w3.org/2000/svg">
+    <rect x="43" y="10" width="14" height="160" rx="6" ry="5" fill="#895111"/>
+    <rect x="43" y="10" width="14" height="160" rx="6" ry="5" fill="#895111"/>
+    <rect x="45" y="15" width="4" height="150" rx="6" ry="6" fill="#A68661"/>
+    <rect x="10" y="22" width="80" height="45" rx="14" ry="12" fill="#6E6E5F"/>
+    <rect x="20" y="37" width="62" height="24" rx="6" ry="6" fill="#898982"/>
+    <rect x="20" y="25" width="62" height="6" rx="4" ry="4" fill="#C2C2B6"/>
+    <rect x="43" y="67" width="14" height="9" fill="#482907"/>
+  </svg>
+</div>
+
+<h1><b><span class="resaltado"> 2.Establecemos la animación</span></b></h1>
+<p>Seguidamente, en el código CSS, vamos a incluir dos cosas.
+Por una parte, en el selector del &lt;div&gt; donde está el martillo, indicamos qué animación tendrá que reproducir, indicando un
+nombre y la duración de la animación expresada en segundos (entre otras propiedades opcionales que a continuación veremos).</p><br>
+
+<img src="../Tutorial/Imagenes/martilloanimacion.png"class="img-lado4">
+<p><p class="texto-lado"></p>
+   <span class="texto-abajo">
+    El nombre de la animación la velocidad es siempre la misma durante toda la animación. (animación_martillo) y la duración (2s) son valores obligatorios, pero existen valores opcionales que nos permiten personalizar la animación, como son:
+    </span>
+</p><br>
+<br style="clear: both;">
+<ul>
+        <li><b>animation-timing-function :</b>Define el tipo de (easing) aceleración que tendrá la animación.</li>
+        <li><b>linear:</b>la velocidad es siempre la misma durante toda la animación.</li>
+        <li><b>ease: </b>la animación comienza lenta, después rápida y acaba lento.</li>
+        <li><b>ease-in:</b>(aceleración) la animación empieza lenta y va acelerándose progresivamente.</li>
+        <li><b>ease-out: </b>(deceleración) la animación empieza rápida y va decelerando progresivamente.</li>
+        <li><b>ease-in-out: </b> la animación empieza y acaba lenta y en el recorrido central va rápida.</li>
+</ul>
+<br>
+<ul>
+        <li><b>animation-direction: </b>Establece la dirección de la animación.</li>
+        <li><b>normal:</b>la animación se reproduce siempre tal y como la hemos definido.</li>
+        <li><b>alternante:</b>primero se reproduce en la dirección definida y posteriormente al revés (y así sucesivamente).</li>
+</ul>
+
+<br>
+<ul>
+        <li><b>animation-delay:</b>Indica si existe retardo (o tiempo de espera) para que se inicie la animación.</li>
+        <li><b>número de segundos de espera: </b>El número de segundos seguido de "s".</li>
+</ul>
+
+<br>
+<ul>
+        <li><b>animation-fill-mode:</b> Indica cómo se quedará el elemento que realiza la animación cuándo ésta finalice.</li>
+        <li><b>none: </b>Al acabar la animación se aplicarán los estilos CSS normales que tenga el propio elemento animado.</li>
+        <li><b>forwards:</b> acabe la animación, el elemento se quedará tal y como acabó la animación (especificadas en el 100%).</li>
+        <li><b>backwards :  </b>Al finalizar la animación, el elemento animado se quedará con las propiedades con las que empezó la animación (especificadas en el 0%).</li>
+</ul>
+<br>
+<p>Así, el ejemplo anterior podría estar complementado por estas propiedades:
+(Se podría escribir todo seguido, pero debido al número de valores y al orden existente para definirlos, posiblemente es más sencillo ir</p>
+<img src="../Tutorial/Imagenes/animationmartillo.png" class="img-lado5"> </p>
+<p></p> 
+   <span class="texto-abajo">
+    <p>indicando las propiedades opcionales por separado):</p>
+    </span>
+<br style="clear: both;">
+<h1><b><span class="resaltado"> 3. Definimos la animación</span></b></h1>
+<p>Igualmente, dentro del mismo código CSS, definimos en qué consistirá dicha animación, indicando el nombre 'animacion_martillo', que hemos creado en el paso anterior.</p>
+<img src="../Tutorial/Imagenes/keyanimation.png" class="img-lado4"></p><span class="texto-abajo">
+    <p>Toda la animación se puede dividir en tantos pasos como sea necesario, aunque lo mínimo son 2: inicio (0%) y final (100%).</p>
+    </span>
+<br style="clear: both;">
+<p>En este ejemplo se han incluido 3 pasos. En el inicio de la animación (0%) se empieza con una rotación del &lt;div&gt; martillo de 0 grados (0deg), en la mitad de la animación (50%),
+   el &lt;div&gt; martillo tendrá una rotación de 90 grados (rotará hacia la derecha) y cuando la animación finalice (100%), el martillo volverá a su rotación inicial.</p>
+
+   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</article>
+</section>
+    </div>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/estilo1.css">
+    <title>transformacion</title>
+</head>
+<body>
+    <header>
+        <h1>transformacion</h1>
+    </header>
+    <nav>
+        <ul>
+            
+            <li> <a href="bordes.html">Bordes</a></li>
+            <li> <a href="sombras.html">Sombras</a></li>
+            <li> <a href="imagenes.html">Cajas</a></li>
+            <li> <a href="posicion.html">Posicion</a></li>
+            <li> <a href="transformacion.html">Transformacion</a></li>
+            <li> <a href="formularios.html">Formularios</a></li>
+            <li> <a href="iframe.html">iframe</a></li>
+            <li> <a href="Transiciones.html">Transiciones</a></li>
+            <li> <a href="columnas.html">Columnas</a></li>
+            <li> <a href="video.html">Video</a></li>
+            <li> <a href="audio.html">Audio</a></li>
+            <li> <a href="transparencia.html">Transparencia</a></li>
+            <li> <a href="animacion.html">Animacion</a></li>
+            <li> <a href="SGV.html">SGV</a></li>
+            <li> <a href="responsive.html">Responsive</a></li>
+            <li> <a href="contenidoeditable.html">Contenido Editable</a></li>
+            <li> <a href="storage.html">Storage</a></li>
+
+        </ul>
+    </nav>
+    <div>
+<!-- organizar el carrucel de la pagina 12 con los banner creados en el programa -->
+</div>
+
+<section>
+    <h2>Transform</h2>
+<article>
+            
+<p>Con HTML5 y CSS3 podemos utilizar la propiedad <b>'transform'</b> para modificar características de un &lt;div&gt; como la posición <b>(position)</b>, la rotación <b>(rotation)</b>, la escala <b>(scale)</b> o el -menos utilizado- el sesgo <b>(skew).</b>
+Este cambio de posición, tamaño o rotación se produce al instante (no hay animación en este cambio, para ello habría que utilizar <b><span class="resaltado"> 'transition'</span></b> o <b><span class="resaltado">'animation'</span></b>).
+
+Para poder comprobar estas propiedades vamos a utilizar un DIV que contiene el dibujo sencillo de un martillo (creado con SVG).
+<img src="../Tutorial/Imagenes/martillo.png" class="img-lado">
+
+A este div le vamos a aplicar todas las transformaciones de posición, rotación, escala y sesgo, partiendo de esta posición, tamaño, escala y apariencia original.
+Es muy importante tener en cuenta que para que <b>'transform'</b> funcione en todos los navegadores deberemos repetir las propiedades anteponiendo los prefijos de cada uno de los navegadores:
+    <ul>
+                <li><b>webkit (para Chrome y Safari) </b></li>
+                <li><b>moz (para Firefox).</b></li>
+                <li><b>o (para Opera)</b></li>
+                <li><b>ms (para versiones modernas de Internet Explorer)</b></li>
+        </ul>
+        <img src="../Tutorial/Imagenes/exploradores.png" >
+</p>
+</article>
+
+<h2>Desplazamiento (translate)</h2> 
+<article>
+ <p>El movimiento se basa en la suma o resta de píxeles en su posición horizontal y vertical respecto a la posición en la que se encuentra el objeto en este momento.
+Con números positivos se desplaza   el objeto hacia la derecha y hacia abajo y con números negativos se desplaza hacia arriba y hacia la izquierda.
+Así, en este ejemplo, el &lt;div&gt; del martillo se desplaza 200 píxeles hacia la derecha y 5 píxeles hacia abajo respecto a su posición original.</p>
+<img src="../Tutorial/Imagenes/desplazamientomartillo.png " >
+<img src="../Tutorial/Imagenes/martillo.png" id="martillo1">
+También es posible utilizar porcentajes, si queremos colocar este martillo en la mitad horizontal de la pantalla (osea 'centrar el martillo horizontalmente') podemos indicar un porcentaje (50%), en vez de utilizar píxeles.
+<img src="../Tutorial/Imagenes/traslatemartillo.png " >
+<img src="../Tutorial/Imagenes/martillo.png" id="martillo2">
+</article>
+
+<h2>Rotación (rotate)</h2> 
+<article>
+<p>rotación se basa en los grados de rotación (de 0º a 360º). El eje de rotación siempre está situado en el centro del &lt;div&gt; y los grados se especifican añadiendo 'deg' después del valor (por ejemplo: 90deg).
+Si se indican valores positivos en los grados de rotación, el objeto rota hacia la derecha. Con los grados especificados en números negativos, el objeto rota hacia la izquierda. (Así, teniendo en cuenta que una vuelta entera equivale a 360º, se aprecia el mismo resultado con 350deg, que con -10deg).
+<img src="../Tutorial/Imagenes/martillorotate.png">
+<img src="../Tutorial/Imagenes/martillo.png" id="martillo3">
+</p> 
+</article>
+
+<h2>Sesgo (skew)</h2> 
+<article>
+<p>Para definir el sesgo se indica primero el sesgo horizontal y posteriormente el vertical.
+Se pueden utilizar valores o positivos según se requiera para la deformación.
+<img src="../Tutorial/Imagenes/martillosesgo.png">
+<img src="../Tutorial/Imagenes/martillo.png" id="martillo4">
+</p> 
+</article>
+
+</section>
+     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</body>
+</html>

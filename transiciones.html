@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/estilo1.css">
+    <title>Transiciones</title>
+</head>
+<body>
+    <header>
+        <h1>Transiciones</h1>
+    </header>
+    <nav>
+        <ul>
+            
+            <li> <a href="bordes.html">Bordes</a></li>
+            <li> <a href="sombras.html">Sombras</a></li>
+            <li> <a href="imagenes.html">Cajas</a></li>
+            <li> <a href="posicion.html">Posicion</a></li>
+            <li> <a href="transformacion.html">Transformacion</a></li>
+            <li> <a href="formularios.html">Formularios</a></li>
+            <li> <a href="iframe.html">iframe</a></li>
+            <li> <a href="Transiciones.html">Transiciones</a></li>
+            <li> <a href="columnas.html">Columnas</a></li>
+            <li> <a href="video.html">Video</a></li>
+            <li> <a href="audio.html">Audio</a></li>
+            <li> <a href="transparencia.html">Transparencia</a></li>
+            <li> <a href="animacion.html">Animacion</a></li>
+            <li> <a href="SGV.html">SGV</a></li>
+            <li> <a href="responsive.html">Responsive</a></li>
+            <li> <a href="contenidoeditable.html">Contenido Editable</a></li>
+            <li> <a href="storage.html">Storage</a></li>
+
+        </ul>
+    </nav>
+<div>
+<!-- organizar el carrucel de la pagina 12 con los banner creados en el programa -->
+</div>
+<section>
+    <h2>Transition</h2>
+     <article>
+            
+            <p><img src="../Tutorial/Imagenes/martillo.png" class="img-lado">Las transiciones (transition) funcionan como pequeñas animaciones que siguen las mismas características que la etiqueta 'transform' (cambio de posición, tamaño, rotación...) aunque con la capacidad de poder especificar una duración para que se produzca dicha transformación y así poder utilizarla como una animación sencilla.
+                Para poder observar su funcionamiento vamos a utilizar un &lt;div&gt; llamado 'martillo' que contiene el dibujo de un martillo (en SVG).
+                 <ul>
+                <li><b>webkit (para Chrome y Safari) </b></li>
+                <li><b>moz (para Firefox).</b></li>
+                <li><b>o (para Opera)</b></li>
+                <li><b>ms (para versiones modernas de Internet Explorer)</b></li>
+                <img src="../Tutorial/Imagenes/exploradores.png" class="img-centro">
+        </ul>
+            </p>
+     </article>
+
+       <h2>Transición con una única propiedad</h2>
+     <article>            
+            <p>producirá que el &lt;div&gt; martillo se desplace horizontamente 400 píxeles hacia la derecha. 
+                Cuando pases con el cursor por encima del martillo que hay bajo este texto se producirá una transición que durará 1 segundo y medio y que
+            </p>
+            <p><img src="../Tutorial/Imagenes/transition.png" class="img-lado2"></p>
+     </article>
+      <article>            
+            <p>producirá que el &lt;div&gt; martillo se desplace horizontamente 400 píxeles hacia la derecha.
+            <img src="../Tutorial/Imagenes/martillo.png" id="martillo">
+            </p>
+     </article>
+
+     <article> <p>En el primer código se hace referencia al &lt;div&gt; que contiene el objeto que va a moverse (#martillo).
+                En este ejemplo se especifica que la transición consistirá 
+                en un movimiento hacia la derecha y que durará 1.5 segundos. Para que esta 
+                transición se produzca debe realizarse el cambio del valof 'left'. Al colocar dicho cambio 
+                bajo ':hover' éste se producirá cuando el usuario coloque el cursor encima de martillo.
+                Al estar utilizando la propiedad 'left', es obligatorio que el valor de la propiedad
+                'position' sea 'absolute' o 'relative' (según las características de lo que se desea conseguir)</p></article>
+    
+     
+         <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</section>
+</body>
+</html> 
+     

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/estilo1.css">
+    <title> Responsive Design (mediaqueries)</title>
+</head>
+<body>
+    <header>
+        <h1>Responsive Design (mediaqueries)</h1>
+    </header>
+    <nav>
+        <ul>
+            
+            <li> <a href="bordes.html">Bordes</a></li>
+            <li> <a href="sombras.html">Sombras</a></li>
+            <li> <a href="imagenes.html">Cajas</a></li>
+            <li> <a href="posicion.html">Posicion</a></li>
+            <li> <a href="transformacion.html">Transformacion</a></li>
+            <li> <a href="formularios.html">Formularios</a></li>
+            <li> <a href="iframe.html">iframe</a></li>
+            <li> <a href="Transiciones.html">Transiciones</a></li>
+            <li> <a href="columnas.html">Columnas</a></li>
+            <li> <a href="video.html">Video</a></li>
+            <li> <a href="audio.html">Audio</a></li>
+            <li> <a href="transparencia.html">Transparencia</a></li>
+            <li> <a href="animacion.html">Animacion</a></li>
+            <li> <a href="SGV.html">SGV</a></li>
+            <li> <a href="responsive.html">Responsive</a></li>
+            <li> <a href="contenidoeditable.html">Contenido Editable</a></li>
+            <li> <a href="storage.html">Storage</a></li>
+
+        </ul>
+    </nav>
+    <div>
+<!-- organizar el carrucel de la pagina 12 con los banner creados en el programa -->
+</div>
+<section>
+    <h2>Múltiples resoluciones</h2>
+<article>
+    <p>Los llamados <b>media queries</b> son una serie de funciones que incorpora CSS3 para que 
+       las páginas web se adapten "racionalmente" o adopten una maquetación diferente según 
+       la resolución en la que se muestre la página web, ya sea en navegadores que funcionan sobre ordenadores con grandes monitores, sobre tablets, móviles o incluso displays de neveras, yogurteras, coches o lavadoras conectadas a Internet.</p>
+
+<br>
+<p>En la actualidad existe una muy amplia variedad de resoluciones de pantalla, pertenecientes a tablets, móviles y otros dispositivos. Por ello es conveniente adoptar una serie de estándares que abarquen las resoluciones más habituales:</p>
+<img src="../Tutorial/Imagenes/responsive.png" class="img-lado6" >
+<br>
+<p>Hace algunos años era mucho más fácil controlar las resoluciones para los diferentes medios, -por ejemplo- la resolución habitual para un móvil era de 320
+   píxeles en modo horizontal y 480 en modo vertical. Actualmente existen móviles que tienen resoluciones equiparables a tablets y a pequeños portátiles. Por ello, para intentar agrupar resoluciones en grupos estándares, podemos utilizar los siguientes grupos:</p>
+
+<br style="clear: both;">
+
+<ul id="columnas5">
+    <li>Resoluciones iguales o menores de 480 píxeles: para móvil</li>
+    <li>Resoluciones de 481px a 768 píxeles: para tablets</li>
+    <li>Resoluciones mayores de 768 píxeles: para ordenadores</li>
+</ul>
+</article>
+
+<h2>¿Dónde colocarlos?</h2>
+<article> 
+<p>Como habitualmente cada página HTML tiene su propia estructura y necesita de una adaptación personalizada, este código CSS se suele añadir en el &lt;style&gt; del &lt;head&gt;, dentro de la propia página HTML, aunque siempre al final, justo antes de cerrar la etiqueta &lt;/style&gt;.
+<br>
+    <img src="../Tutorial/Imagenes/resoluciones.png" class="img-lado6" >
+
+<p> Primero colocamos todos los selectores habituales de la página, ya sea dentro del &lt;head&gt; o bien dentro un archivo CSS externo.</p>
+<p>Después, al final del código CSS, añadimos el código de los media queries, que se encargará de modificar el diseño de la página según la resolución en la que se muestre.</p>
+<head>	
+  <style type="text/css">
+
+   body{
+      background-color:white;
+      font-size:14px;
+   }	
+
+   #bloque1{
+      font-size:15px;
+   }
+
+   @media only screen and (max-width:320px){
+    body{
+      background-color:red;
+    }
+    #bloque1{
+      font-size:12px;
+    }
+  }
+  </style>
+</head>
+
+ <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</article>
+</section>  
+</body>
+</html>

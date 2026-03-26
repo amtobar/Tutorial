@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/estilo1.css">
+    <title>Imágenes vectoriales SVG</title>
+</head>
+<body>
+    <header>
+        <h1>Imágenes vectoriales SVG</h1>
+    </header>
+    <nav>
+        <ul>
+            
+            <li> <a href="bordes.html">Bordes</a></li>
+            <li> <a href="sombras.html">Sombras</a></li>
+            <li> <a href="imagenes.html">Cajas</a></li>
+            <li> <a href="posicion.html">Posicion</a></li>
+            <li> <a href="transformacion.html">Transformacion</a></li>
+            <li> <a href="formularios.html">Formularios</a></li>
+            <li> <a href="iframe.html">iframe</a></li>
+            <li> <a href="Transiciones.html">Transiciones</a></li>
+            <li> <a href="columnas.html">Columnas</a></li>
+            <li> <a href="video.html">Video</a></li>
+            <li> <a href="audio.html">Audio</a></li>
+            <li> <a href="transparencia.html">Transparencia</a></li>
+            <li> <a href="animacion.html">Animacion</a></li>
+            <li> <a href="SGV.html">SGV</a></li>
+            <li> <a href="responsive.html">Responsive</a></li>
+            <li> <a href="contenidoeditable.html">Contenido Editable</a></li>
+            <li> <a href="storage.html">Storage</a></li>
+
+        </ul>
+    </nav>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejemplo práctico de Storage</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        header h4 {
+            font-size: 1.8rem;
+            margin: 0;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        h4 {
+            background-color: #4da4f1;
+            color: #2c3e50;
+            padding: 10px;
+            border-radius: 5px;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        pre {
+            background-color: #e1f5fe;
+            border-left: 4px solid #0288d1;
+            padding: 10px;
+            overflow-x: auto;
+            border-radius: 4px;
+        }
+
+        button {
+            background-color: #0288d1;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            margin: 5px 0;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0277bd;
+        }
+
+        input[type="text"] {
+            padding: 5px;
+            margin: 5px 0;
+            width: 200px;
+        }
+
+        .alert-box {
+            background-color: #fff3e0;
+            border-left: 4px solid #ff9800;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h4>Ejemplo práctico de Storage</h4>
+</header>
+
+<section>
+    <p>Si es la primera vez que accedes a esta página y no has rellenado antes el formulario siguiente, el navegador te pedirá tu nombre.</p>
+    <p>Si escribes tu nombre y pulsas "Guardar", la siguiente vez que accedas, el navegador te saludará automáticamente por tu nombre.</p>
+</section>
+
+<section>
+    <h4>Escribe tu nombre:</h4>
+    <input type="text" id="nombreInput" placeholder="Escribe tu nombre">
+    <button onclick="guardarNombre()">Guardar</button>
+    <button onclick="borrarNombre()">Borrar nombre</button>
+    <div id="saludo" class="alert-box"></div>
+</section>
+
+<section>
+    <h4>Ejemplo de contador de visitas</h4>
+    <div id="contador" class="alert-box"></div>
+</section>
+
+<section>
+    <h4>Ejemplos de código</h4>
+    <pre>
+if (localStorage.veces==undefined){
+    localStorage.veces = 1;
+} else {
+    localStorage.veces = Number(localStorage.veces) + 1;
+}
+document.write("Visitas: "+localStorage.veces+" veces.");
+    </pre>
+</section>
+
+<script>
+    // Guardar nombre en localStorage
+    function guardarNombre() {
+        const nombre = document.getElementById('nombreInput').value;
+        if(nombre) {
+            localStorage.setItem('nombre', nombre);
+            mostrarSaludo();
+        }
+    }
+
+    // Mostrar saludo si hay nombre guardado
+    function mostrarSaludo() {
+        const nombre = localStorage.getItem('nombre');
+        const div = document.getElementById('saludo');
+        if(nombre) {
+            div.textContent = "¡Ey! Ya te conozco. Hola " + nombre;
+        } else {
+            div.textContent = "";
+        }
+    }
+
+    // Borrar nombre
+    function borrarNombre() {
+        localStorage.removeItem('nombre');
+        mostrarSaludo();
+    }
+
+    // Contador de visitas
+    if (localStorage.veces == undefined) {
+        localStorage.veces = 1;
+    } else {
+        localStorage.veces = Number(localStorage.veces) + 1;
+    }
+    document.getElementById('contador').textContent = "Visitas: " + localStorage.veces + " veces.";
+
+    // Mostrar saludo al cargar
+    mostrarSaludo();
+</script>
+     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</section>
+</body>
+</html>
